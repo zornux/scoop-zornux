@@ -6,11 +6,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/zornux/zornux-dist/releases/download/v1.7.0/zornux-1.7.0-win-x64.zip",
-      "hash": "4d4c72e89a17ed0ebf110949b7e40f8bd479dabe2be775ec751e8513655fa8e4"
+      "hash": "35ef4fbaca6fa69a763a526a11598f620d3e94e6f6269ab1f0ad792eb370da65"
     },
     "arm64": {
       "url": "https://github.com/zornux/zornux-dist/releases/download/v1.7.0/zornux-1.7.0-win-arm64.zip",
-      "hash": "05c36533daa43002ca2e91d778b42b49470121cd7fab9635e4bd2ba6c001a6a3"
+      "hash": "39aa1e604b719e72037586d90c39552825d7e2d22723934b881f5f4a9fbc4b1b"
     }
   },
   "bin": "zornux.exe",
