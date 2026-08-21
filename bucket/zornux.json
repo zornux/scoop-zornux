@@ -1,16 +1,16 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "The English-readable programming language",
   "homepage": "https://zornux.dev",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/zornux/zornux-dist/releases/download/v1.8.0/zornux-1.8.0-win-x64.zip",
-      "hash": "b9e78dbb5c3b739966ed044d4dd31485e2ef9236a60baee25519b1fd3c59b212"
+      "url": "https://github.com/zornux/zornux-dist/releases/download/v1.9.0/zornux-1.9.0-win-x64.zip",
+      "hash": "9e5f836a9a344e93ce55bf68ab3a711d46db91dd25095d39a1f161f15ea948bf"
     },
     "arm64": {
-      "url": "https://github.com/zornux/zornux-dist/releases/download/v1.8.0/zornux-1.8.0-win-arm64.zip",
-      "hash": "679526a8f239eccbd9b8847f96e8acb48e188f1c51b3d2d9f0ab7775fd63c2ca"
+      "url": "https://github.com/zornux/zornux-dist/releases/download/v1.9.0/zornux-1.9.0-win-arm64.zip",
+      "hash": "12894f9a5ca8fa49d28a3fddb2c9d412647a654f67fdf184e04c9d77cbd0df1f"
     }
   },
   "bin": "zornux.exe",
